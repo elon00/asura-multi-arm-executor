@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms asura_multi_arm_executor_reentrancy_blocked
+#print axioms asura_multi_arm_executor_underpaid_rejected
+#print axioms asura_multi_arm_executor_zero_owner_rejected
+#print axioms asura_multi_arm_executor_mint_preserves_cap
+#print axioms asura_multi_arm_executor_mint_conserves_supply_diff
+end LeanVerify
